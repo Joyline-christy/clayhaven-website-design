@@ -1,0 +1,67 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #fffaf6;
+    color: #3b2f2f;
+    margin-top: 65px;
+  }
+  .about-section {
+    padding: 60px 100px;
+    background-color: #f3d7c1;
+    text-align: center;
+  }
+
+  .about-section h1,
+  .about-section h2 {
+    color: #4b2e05;
+  }
+
+  .about-section p {
+    font-size: 17px;
+    line-height: 1.6;
+    max-width: 800px;
+    margin: 0 auto 30px;
+  }
+
+  /* Reviews Section */
+  .reviews-section {
+    padding: 60px 100px;
+    background-color:#f3d7c1 ;
+    text-align: center;
+  }
+
+  .reviews-section h2 {
+    color: #4b2e05;
+    margin-bottom: 40px;
+  }
+
+  .reviews {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+  }
+
+  .review-card {
+    background-color: #f5f3f2;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 25px;
+    width: 300px;
+    text-align: center;
+    transition: transform 0.3s ease;
+  }
+
+  .review-card:hover {
+    transform: translateY(-5px);
+  }
+
+  .review-card p {
+    font-style: italic;
+    color: #5a4a3f;
+  }
+
+  .review-card h4 {
+    margin-top: 15px;
+    color: #4b2e05;
+  }
